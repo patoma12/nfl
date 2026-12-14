@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL</title>
+  </head>
+  <style>  nav {
+    display: flex;
+    justify-content: center;
+    background-color: #222;
+    position: sticky;
+    top: 0;
+  }
+
+  nav a {
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    transition: 0,3s;
+  }
+
+  nav a:hover {
+    background-color: var(--color-principal);
+  }  
+
+  main{
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+  }  
+
+  section {
+    background-color: white;
+    margin-bottom: 40px;
+    padding: 25px;
+    border-radious: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  }
+  </style>
+  <hr>
+  <center><h1>NFL Podcast</h1></center>
+ <nav>
+    <a href="#info">Informacion</a>
+    <a href="#galeria">Galeria</a>
+  </nav>
+
+  <main>
+
+  <section>
+    <section id="info">
+    <h2>Resumen semana 13</h2>
+    <div class="#info">
+      <div>
+        <p>
+          En este sitio podras enterarte cada fin de semana sobre las novedades de NFL.
+          Te informaremos sobre los eventos y acciones mas relevantes de la semana.
+        </p>
+        <p>
+          El objetivo es matener al usuario informado sobre este deporte asi como dar una opinión objetiva sobre lo que pasa cada fin de semana.
+        </p>
+      </div>
+      <center><audio controls>								
+		<source src="AUDIO1.mp3" type="audio/MP3">														
+		Tu navegador no puede reproducir este audio							
+	</audio>						
+</center>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Los 6 mejores partidos de la semana 13</h2>
+    <div class="galeria">
+<center><video controls>					  
+								  
+				<source src="topcatches.mp4" type="video/mp4">				  
+								  
+				Tu navegador no puede reproducir este video				  
+								  
+								  
+			</video>
+<video controls>					  
+								  
+				<source src="toptochdown.mp4" type="video/mp4">				  
+								  
+				Tu navegador no puede reproducir este video				  
+								  
+								  
+			</video>
+<video controls>					  
+								  
+				<source src="topdefensive.mp4" type="video/mp4">				  
+								  
+				Tu navegador no puede reproducir este video				  
+								  
+								  
+			</video></center>
+
+    </div>
+  </section>
+
+  <section id="interactivo" class="interactivo">
+  </section>
+    
+  </main>  
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
